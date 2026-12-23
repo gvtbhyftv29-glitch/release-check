@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-23",
+  "regions": [
+    {
+      "id": "ulsan",
+      "label": "울산",
+      "file": "ulsan.json",
+      "count": 22,
+      "bbox": [
+        35.46612,
+        129.10735,
+        35.81688,
+        129.49544
+      ]
+    },
+    {
+      "id": "gyeonggi-suwon",
+      "label": "수원·화성·용인",
+      "file": "gyeonggi-suwon.json",
+      "count": 21,
+      "bbox": [
+        37.16972,
+        126.77967,
+        37.39904,
+        127.15647
+      ]
+    },
+    {
+      "id": "gyeonggi-namyangju",
+      "label": "남양주·구리·하남",
+      "file": "gyeonggi-namyangju.json",
+      "count": 18,
+      "bbox": [
+        37.51517,
+        127.11516,
+        37.75069,
+        127.39504
+      ]
+    }
+  ]
+}
