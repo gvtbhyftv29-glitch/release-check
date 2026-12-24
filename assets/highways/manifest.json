@@ -1,0 +1,78 @@
+{
+ "schemaVersion": 1,
+ "updatedAt": "2026-12-24",
+ "source": "OpenStreetMap (© OpenStreetMap contributors, ODbL)",
+ "rdpToleranceM": null,
+ "groups": [
+  {
+   "id": "capital",
+   "label": "수도권 고속도로",
+   "file": "capital.json",
+   "count": 11,
+   "points": 15357,
+   "ids": [
+    "hw:gyeongbu",
+    "hw:yeongdong",
+    "hw:seohaean",
+    "hw:ring1",
+    "hw:jungbu",
+    "hw:seoul_yangyang",
+    "hw:hanyang_incheon",
+    "hw:gyeongin2",
+    "hw:yongin_seoul",
+    "hw:seoul_munsan",
+    "hw:sejong_pocheon"
+   ],
+   "bbox": [
+    34.83881,
+    126.42804,
+    38.06253,
+    129.19691
+   ]
+  },
+  {
+   "id": "south",
+   "label": "영남·호남 고속도로",
+   "file": "south.json",
+   "count": 6,
+   "points": 12914,
+   "ids": [
+    "hw:ulsan",
+    "hw:donghae_bu",
+    "hw:namhae",
+    "hw:honam",
+    "hw:jungbu_naeryuk",
+    "hw:joongang"
+   ],
+   "bbox": [
+    34.96222,
+    126.78361,
+    37.84379,
+    129.42718
+   ]
+  },
+  {
+   "id": "seoul-urban",
+   "label": "서울 도시고속도로",
+   "file": "seoul-urban.json",
+   "count": 8,
+   "points": 2986,
+   "ids": [
+    "hw:olympic",
+    "hw:gangbyeon",
+    "hw:dongbu",
+    "hw:seobu",
+    "hw:naebu",
+    "hw:bukbu",
+    "hw:gangnam_ring",
+    "hw:bundang_suseo"
+   ],
+   "bbox": [
+    37.32191,
+    126.8049,
+    37.70877,
+    127.1821
+   ]
+  }
+ ]
+}
