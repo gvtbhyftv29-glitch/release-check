@@ -1,0 +1,122 @@
+{
+ "schemaVersion": 1,
+ "updatedAt": "2026-12-24",
+ "source": "OpenStreetMap (© OpenStreetMap contributors, ODbL)",
+ "groups": [
+  {
+   "id": "ktx-srt",
+   "label": "KTX·SRT 고속철도",
+   "file": "ktx-srt.json",
+   "count": 5,
+   "points": 1580,
+   "lines": [
+    "ktx-gb",
+    "ktx-hn",
+    "ktx-jl",
+    "ktx-gn",
+    "srt"
+   ],
+   "bbox": [
+    34.75794,
+    126.3866,
+    37.76508,
+    129.1885
+   ]
+  },
+  {
+   "id": "seoul-metro",
+   "label": "서울·수도권 지하철",
+   "file": "seoul-metro.json",
+   "count": 12,
+   "points": 2427,
+   "lines": [
+    "line1",
+    "line2",
+    "line3",
+    "line4",
+    "line5",
+    "line6",
+    "line7",
+    "line8",
+    "line9",
+    "shinbundang",
+    "sinlim",
+    "ui"
+   ],
+   "bbox": [
+    36.76832,
+    126.61702,
+    38.10046,
+    127.22368
+   ]
+  },
+  {
+   "id": "gyeonggi-commuter",
+   "label": "수도권 광역전철·기타",
+   "file": "gyeonggi-commuter.json",
+   "count": 12,
+   "points": 1772,
+   "lines": [
+    "gyeongui",
+    "suinbundang",
+    "gyeongchun",
+    "airport",
+    "gtxa",
+    "seohae",
+    "gimpo",
+    "gyeonggang",
+    "incheon1",
+    "incheon2",
+    "everline",
+    "uijeongbu"
+   ],
+   "bbox": [
+    37.19848,
+    126.42163,
+    37.89905,
+    127.73391
+   ]
+  },
+  {
+   "id": "busan-ulsan",
+   "label": "부산·울산·경남",
+   "file": "busan-ulsan.json",
+   "count": 6,
+   "points": 974,
+   "lines": [
+    "busan1",
+    "busan2",
+    "busan3",
+    "busan4",
+    "bglight",
+    "donghae"
+   ],
+   "bbox": [
+    35.04763,
+    128.86399,
+    36.16406,
+    129.38357
+   ]
+  },
+  {
+   "id": "daegu-daejeon-gwangju",
+   "label": "대구·대전·광주",
+   "file": "daegu-daejeon-gwangju.json",
+   "count": 5,
+   "points": 480,
+   "lines": [
+    "daegu1",
+    "daegu2",
+    "daegu3",
+    "daejeon1",
+    "gwangju1"
+   ],
+   "bbox": [
+    35.10682,
+    126.76878,
+    36.39149,
+    128.81752
+   ]
+  }
+ ]
+}
